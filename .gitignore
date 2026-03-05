@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Pipeline data (large audio files, transcripts, processed archives)
+inbox/
+processed/
+transcripts/
+errors.log
+
+# Test data
+Joey/
